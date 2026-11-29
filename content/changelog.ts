@@ -96,12 +96,49 @@ export interface ChangelogVersion {
 export const changelogVersions: Record<Lang, ChangelogVersion[]> = {
   en: [
     {
-      version: 'v2.3.9',
-      highlight: 'More in the Alt menu, and settings that save in order.',
+      version: 'v2.4.0',
+      highlight: 'Four partial languages, and fixes for timing problems.',
       status: 'Under Review',
       statusClass: 'under-review',
       latest: true,
       defaultOpen: true,
+      theme: 'This release adds four interface languages: Spanish, French, Simplified Chinese, and Traditional Chinese. All four are partial, no native speaker has reviewed them yet, and anything untranslated stays in English. The rest is fixes for timing problems, where something that ran at the wrong moment could get in the way of what you had just done, plus the settings-saving work that v2.3.9 left open. Most fixes were verified in automated tests with the timing forced, so we do not know how often you would have hit them in normal use.',
+      sections: [
+        {
+          title: 'New Features',
+          items: [
+            { term: ['Spanish, French, Simplified Chinese, Traditional Chinese (partial)'], description: ['You can now pick these four as the interface language. Only a small part of the screen is translated and no native speaker has reviewed the wording, so translated and English text appear side by side on the same screen. Feedback on the translations is welcome.'] },
+            { term: ['Fonts for Chinese text'], description: ['Body text, the academic font style, the Archive view, and code now have separate font lists for Traditional and Simplified Chinese. What you see depends on which Chinese fonts your computer has.'] },
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            { term: ['Settings saving: the four open items from v2.3.9'], description: ['The recent export folders list, the queue of system-note deletions after a Git push, RSS settings applied from sync, and snippets and export presets you save by hand while a sync arrives now work out the new value inside their turn, from the latest saved data. If your local RSS settings change while a sync is being worked out, the app fetches the remote again instead of applying the old result. We never saw a setting actually get lost, before or after this change, and the tests use simulated storage.'] },
+            { term: ['The page language follows your interface language'], description: ['The New Tab and Side Panel pages used to be marked as Japanese whatever your interface language was. They are now set from your interface language. Checked with unit tests only; we did not look at the pages in a browser.'] },
+            { term: ['Build and test tools updated for reported vulnerabilities'], description: ['The dependency audit went from 7 high-severity findings to 0. The counts include tools used only to build and test the extension, and we did not check whether any finding could affect the extension you install.'] },
+          ],
+        },
+        {
+          title: 'Fixed',
+          items: [
+            { term: ['Alt quick menu'], description: ['The menu staying open after a series jump with Alt+PageUp / Alt+PageDown no longer happens in our automated tests. Not tested with a physical keyboard.'] },
+            { term: ['Note log Esc'], description: ['Pressing Esc right after opening the Note log now closes it in our automated tests. Not tested with a physical keyboard.'] },
+            { term: ['Tooltips'], description: ['Tooltips no longer lose a hover that starts right as the screen appears, or while the voice menu in RSVP updates. We do not know how often this happened.'] },
+            { term: ['Focus Mode'], description: ['Turning on Focus Mode no longer moves your reading position on its own.'] },
+            { term: ['Selection toolbar'], description: ['We handled a possible brief flicker of the expanded part right after it closes. This is an inference from reading the code; we have not seen it on screen.'] },
+            { term: ['GitHub Alert'], description: ['Alert blocks in the editor now draw their left border in the colour of their type. We adjusted the colours for Light and Parchment, and the in-app read-only viewer shows darker borders in those two themes. We have not looked at them by eye.'] },
+            { term: ['Table of contents search'], description: ['The clear button showed the wrong tooltip ("unpin"). It now says to clear the search.'] },
+            { term: ['Find & Replace'], description: ['We rebuilt the old version and confirmed why text typed in the Replace box could land in the search box. The fix itself shipped in v2.3.9, and we do not know how often it happened in normal use.'] },
+          ],
+        },
+      ],
+    },
+    {
+      version: 'v2.3.9',
+      highlight: 'More in the Alt menu, and settings that save in order.',
+      status: 'Released',
+      statusClass: 'released',
       theme: 'This release puts more everyday switches in the menu that opens when you tap Alt on its own, and makes the remaining places that save settings take turns. We also updated libraries after reported vulnerabilities and fixed two small bugs. Some places that save settings are not covered yet and are planned for the next release.',
       sections: [
         {
@@ -1695,12 +1732,49 @@ export const changelogVersions: Record<Lang, ChangelogVersion[]> = {
   ],
   ja: [
     {
-      version: 'v2.3.9',
-      highlight: 'Altメニューの操作を追加、設定の保存を順番待ちに。',
+      version: 'v2.4.0',
+      highlight: '部分対応の4言語を追加、タイミングまわりの不具合を修正。',
       status: '審査中',
       statusClass: 'under-review',
       latest: true,
       defaultOpen: true,
+      theme: '表示言語にスペイン語・フランス語・簡体字中国語・繁体字中国語を追加するリリース。4言語とも部分対応で、ネイティブスピーカーによる確認はまだなく、未翻訳の部分は英語のまま表示される。ほかは、処理のタイミングがずれて操作の邪魔になる問題の修正と、v2.3.9で残した設定保存の順番待ちの完了。修正の多くは、タイミングを強制した自動テストで確認したもので、通常の利用でどれくらいの頻度で起きていたかは分かっていない。',
+      sections: [
+        {
+          title: 'New Features',
+          items: [
+            { term: ['スペイン語・フランス語・簡体字・繁体字中国語（部分対応）'], description: ['表示言語にこの4つを選べる。翻訳済みなのは画面のごく一部で、訳文のネイティブスピーカーによる確認もまだなので、同じ画面に翻訳と英語が並んで表示される。訳文へのフィードバックを歓迎します。'] },
+            { term: ['中国語向けのフォント'], description: ['本文、Academicスタイル、Archive表示、コードに、繁体字用と簡体字用のフォント指定を分けて設けた。実際の表示は、お使いのコンピューターにある中国語フォントによって変わる。'] },
+          ],
+        },
+        {
+          title: 'Changed',
+          items: [
+            { term: ['設定の保存：v2.3.9で残した4件に対応'], description: ['最近のエクスポート先フォルダー、Git push後のシステムノート削除キュー、同期から反映するRSS設定、同期の受信中に手動で保存したスニペットとプリセットが、順番が来てから最新の保存データをもとに新しい値を計算するようになった。同期の計算中にローカルのRSS設定が変わった場合は、古い結果をそのまま反映せず、リモートを取得し直す。設定が実際に失われる場面は、変更の前後とも見ていない。検証は模擬ストレージで行った。'] },
+            { term: ['ページの言語設定をUI言語に追従'], description: ['New TabとSide Panelのページを、表示言語に関わらず日本語として扱わなくなった。表示言語に合わせて設定される。確認はユニットテストのみで、ブラウザ上の表示は見ていない。'] },
+            { term: ['ビルド・テスト用ツールを脆弱性の報告に対応して更新'], description: ['依存関係の監査で、重大度high の指摘が7件から0件になった。ビルドとテストにだけ使うツールも含む数字で、インストールされる拡張機能に影響があったかは確認していない。'] },
+          ],
+        },
+        {
+          title: 'Fixed',
+          items: [
+            { term: ['Altクイック操作'], description: ['Alt+PageUp / Alt+PageDownでシリーズを移動した後、メニューが開いたままになる件を、自動テストでは解消した。物理キーボードでは確認していない。'] },
+            { term: ['Note logのEsc'], description: ['開いた直後にEscを押しても閉じられない件を、自動テストでは解消した。物理キーボードでは確認していない。'] },
+            { term: ['ツールチップ'], description: ['表示された直後や、RSVPの音声メニューの更新中にホバーを始めると、ツールチップが出ないことがあった件を修正した。どれくらいの頻度で起きていたかは分かっていない。'] },
+            { term: ['フォーカスモード'], description: ['開始したときに、読書位置が勝手に動かないようにした。'] },
+            { term: ['選択ツールバー'], description: ['拡張部が閉じた直後に、短くちらつく可能性への対処を入れた。コードを読んでの推測で、画面上では確認していない。'] },
+            { term: ['GitHub Alert'], description: ['エディタ内のAlertの左罫線が、種類ごとの色で描画されるようになった。LightとParchmentでは罫線の色を調整している。アプリ内の読み取り専用ビューでも、この2テーマのAlert罫線が濃くなる。目視では確認していない。'] },
+            { term: ['目次検索のクリアボタン'], description: ['ツールチップの文言が「固定を解除」になっていた件を、「検索をクリア」に修正した。'] },
+            { term: ['検索と置換'], description: ['置換欄に入力した文字が検索欄に入る件を、旧バージョンで再現して原因を確認した。修正自体はv2.3.9で出荷済みで、通常の利用でどれくらい起きていたかは分かっていない。'] },
+          ],
+        },
+      ],
+    },
+    {
+      version: 'v2.3.9',
+      highlight: 'Altメニューの操作を追加、設定の保存を順番待ちに。',
+      status: 'リリース済',
+      statusClass: 'released',
       theme: 'Altを単独で押すメニューに日常の切り替えを増やし、設定を保存する残りの箇所を順番待ちにするリリース。報告された脆弱性に対応してライブラリを更新し、小さな不具合を2件修正した。設定を保存する箇所には、まだ対象外のものが一部あり、次のリリースで対応予定。',
       sections: [
         {

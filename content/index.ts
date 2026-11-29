@@ -198,23 +198,23 @@ export const indexSections: Record<Lang, IndexSectionsCopy> = {
     ],
     recentEyebrow: "What's New",
     recentHeading: 'Recently Added',
-    recentStatus: 'v2.3.9 — More in the Alt menu, and settings that save in order.',
+    recentStatus: 'v2.4.0 — Four partial languages, and fixes for timing problems.',
     recentItems: [
       {
-        title: 'More in the Alt menu',
-        body: 'Tap Alt on its own to toggle Focus Mode, the Scratchpad, and the Note log from the same menu, and to jump to the previous or next part of a series.',
+        title: 'Four partial languages',
+        body: 'The interface can now show Spanish, French, Simplified Chinese, and Traditional Chinese. Only a small part is translated so far and everything else stays in English. No native speaker has reviewed the wording yet, and feedback is welcome.',
       },
       {
-        title: 'Settings that save in order',
-        body: 'Places that save settings now take turns, so changes made at nearly the same moment are saved one after another. A few places are not covered yet and are planned for the next version.',
+        title: 'Fonts for Chinese text',
+        body: 'Chinese text now uses fonts suited to Traditional or Simplified Chinese. What you see depends on which Chinese fonts your computer has.',
       },
       {
-        title: 'Libraries updated after reported vulnerabilities',
-        body: 'We updated the libraries behind pasted-content cleanup and the editor core.',
+        title: 'Fixes for timing problems',
+        body: 'We fixed things that ran at the wrong moment and got in the way: the Alt menu, the Esc key in the Note log, tooltips, Focus Mode, and the selection toolbar. Most were verified in automated tests with the timing forced. The settings-saving work left open in v2.3.9 is finished.',
       },
       {
-        title: 'Two small fixes',
-        body: 'Find & Replace keeps focus in the Replace box once you click it, and the Note log shortcut checks the current state when you press it.',
+        title: 'Alert borders in their own colour',
+        body: 'Alert blocks in the editor draw their left border in the colour of their type.',
       },
     ],
     faqEyebrow: 'FAQ',
@@ -317,23 +317,23 @@ export const indexSections: Record<Lang, IndexSectionsCopy> = {
     ],
     recentEyebrow: "What's New",
     recentHeading: '最近の追加機能',
-    recentStatus: 'v2.3.9 — Altメニューの操作を追加、設定の保存を順番待ちに。',
+    recentStatus: 'v2.4.0 — 部分対応の4言語を追加、タイミングまわりの不具合を修正。',
     recentItems: [
       {
-        title: 'Altメニューの操作を追加',
-        body: 'Altを単独で押すメニューから、Focus Mode・Scratchpad・Note logを切り替え、シリーズの前後のパートへ移動できる。',
+        title: '部分対応の4言語を追加',
+        body: '表示言語にスペイン語・フランス語・簡体字中国語・繁体字中国語を追加した。翻訳済みなのは画面のごく一部で、残りは英語のまま表示される。訳文のネイティブスピーカーによる確認はまだで、フィードバックを歓迎する。',
       },
       {
-        title: '設定の保存を順番待ちに',
-        body: '設定を保存する箇所を順番待ちにし、ほぼ同時の変更を順に保存するようにした。まだ対象外の箇所が一部あり、次のバージョンで対応予定。',
+        title: '中国語向けのフォント',
+        body: '中国語の文字は、繁体字・簡体字それぞれに合うフォントで表示する。実際の見え方は、お使いのコンピューターにある中国語フォントによって変わる。',
       },
       {
-        title: '脆弱性の報告があったライブラリを更新',
-        body: '貼り付け内容の無害化とエディタの中核を担うライブラリを更新した。',
+        title: 'タイミングまわりの不具合を修正',
+        body: '処理のタイミングがずれて操作の邪魔になる問題を修正した。対象はAltメニュー、Note logのEsc、ツールチップ、Focus Mode、選択ツールバー。多くはタイミングを強制した自動テストでの確認。v2.3.9で残した設定保存の順番待ちも完了した。',
       },
       {
-        title: '小さな修正を2件',
-        body: '置換欄をクリックした後、検索欄へフォーカスが戻らない。Note logのショートカットは、押した時点の状態で判断する。',
+        title: 'Alertの罫線を種類ごとの色に',
+        body: 'エディタ内のAlertの左罫線が、種類ごとの色で描画される。',
       },
     ],
     faqEyebrow: 'FAQ',
@@ -380,13 +380,13 @@ export const indexJsonLd: Record<Lang, Record<string, unknown>> = {
     isAccessibleForFree: true,
     keywords:
       'Markdown editor, Chrome extension, Web Clipper, AI output, ChatGPT, Claude, Git sync, side panel, Obsidian compatible, Zenn, Hugo, EPUB export, LaTeX, Mermaid, offline, no telemetry',
-    dateModified: '2026-11-09',
+    dateModified: '2026-11-29',
     offers: {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'USD',
     },
-    softwareVersion: '2.3.9',
+    softwareVersion: '2.4.0',
     author: {
       '@type': 'Person',
       name: 'Mark It Down Developer',
@@ -452,13 +452,13 @@ export const indexJsonLd: Record<Lang, Record<string, unknown>> = {
     isAccessibleForFree: true,
     keywords:
       'Markdownエディタ, Chrome拡張, Webクリッパー, AI出力, ChatGPT, Claude, Git同期, サイドパネル, Obsidian互換, Zenn, Hugo, EPUBエクスポート, LaTeX, Mermaid, オフライン, テレメトリなし',
-    dateModified: '2026-11-09',
+    dateModified: '2026-11-29',
     offers: {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'JPY',
     },
-    softwareVersion: '2.3.9',
+    softwareVersion: '2.4.0',
     author: {
       '@type': 'Person',
       name: 'Mark It Down Developer',
