@@ -164,7 +164,8 @@ export const faqCategories: Record<Lang, FaqCategory[]> = {
                 ['AI Chat Extraction (Claude, ChatGPT, Grok, Gemini)'],
                 ['RSS Reader and Repository Reader (connect to the feed, article, or GitHub source you open)'],
                 ['Git sync (Push, Pull, Fetch)'],
-                ['HTML export (non-self-contained) and math zoom — CDN for KaTeX CSS'],
+                ['Opening exported HTML: standard HTML may load math and code styles from jsDelivr; self-contained HTML may load math fonts from jsDelivr. Without a connection or cached resources, formatting may be incomplete.'],
+                ['Math zoom — CDN for KaTeX CSS'],
               ],
             },
           ],
@@ -596,7 +597,8 @@ export const faqCategories: Record<Lang, FaqCategory[]> = {
                 ['AI会話抽出（Claude、ChatGPT、Grok、Gemini）'],
                 ['RSS Reader・Repository Reader（開いたフィード、記事、GitHubの取得元へ接続）'],
                 ['Git同期（Push、Pull、Fetch）'],
-                ['HTMLエクスポート（非Self-Contained）・数式の拡大表示 — KaTeX CSSのCDN参照'],
+                ['エクスポートしたHTMLを開く場合: 通常のHTMLは数式やコードのスタイルをjsDelivrから取得する場合があります。self-contained HTMLも数式のフォントをjsDelivrから取得する場合があります。通信できずキャッシュもない場合、表示が不完全になることがあります。'],
+                ['数式の拡大表示 — KaTeX CSSのCDN参照'],
               ],
             },
           ],
@@ -1042,7 +1044,7 @@ export const faqJsonLd: Record<Lang, Record<string, unknown>> = {
         name: 'Can I use Mark It Down offline?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes — everyday writing is fully offline. Editing, saving, note management, Mermaid diagrams, KaTeX math, syntax highlighting, and all export formats (PDF, PNG, DOCX, .md, EPUB, LaTeX) work offline. Requires internet: Web Clipper, AI Chat Extraction, Git sync, and CDN-based HTML export.',
+          text: 'Yes — everyday writing is fully offline. Editing, saving, note management, Mermaid diagrams, KaTeX math, syntax highlighting, and export to PDF, PNG, DOCX, .md, EPUB and LaTeX are processed locally. When opened, standard HTML may load math and code styles from jsDelivr; self-contained HTML may load math fonts from jsDelivr. Without a connection or cached resources, formatting may be incomplete. Web Clipper, AI Chat Extraction and Git sync also require internet.',
         },
       },
       {
@@ -1312,7 +1314,7 @@ export const faqJsonLd: Record<Lang, Record<string, unknown>> = {
         name: 'オフラインでも使えますか？',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'はい — 日常の執筆作業は完全オフラインで動作します。編集・保存・ノート管理、Mermaid図・KaTeX数式・シンタックスハイライト、PDF / PNG / DOCX / .md / EPUB / LaTeX エクスポートがオフラインで使えます。インターネット接続が必要なもの: Web Clipper、AI会話抽出、Git同期、CDN参照のHTMLエクスポート。',
+          text: 'はい — 日常の執筆作業は完全オフラインで動作します。編集・保存・ノート管理、Mermaid図・KaTeX数式・シンタックスハイライト、PDF / PNG / DOCX / .md / EPUB / LaTeX エクスポートはローカルで処理されます。エクスポートした通常のHTMLを開くと、数式やコードのスタイルをjsDelivrから取得する場合があります。self-contained HTMLも数式のフォントをjsDelivrから取得する場合があります。通信できずキャッシュもない場合、表示が不完全になることがあります。Web Clipper、AI会話抽出、Git同期もインターネット接続が必要です。',
         },
       },
       {

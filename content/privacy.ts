@@ -31,7 +31,7 @@ export const privacyContent: Record<Lang, PrivacyCopy> = {
     description:
       "Privacy policy for Mark It Down: local storage, no account, Web Clipper permissions, RSS feeds, optional Git sync, and Chrome extension data handling.",
     h1: 'Privacy for a local-first Markdown editor',
-    lastUpdated: 'Last Updated: July 2026 (v2.3.2)',
+    lastUpdated: 'Last Updated: December 2026',
   },
   ja: {
     lang: 'ja',
@@ -39,7 +39,7 @@ export const privacyContent: Record<Lang, PrivacyCopy> = {
     description:
       'Mark It Downのプライバシーポリシー。ローカル保存、アカウント不要、Web Clipper権限、RSSフィード、任意のGit同期、Chrome拡張のデータ扱い。',
     h1: 'ローカルファーストMarkdownエディタのプライバシー',
-    lastUpdated: '最終更新日: 2026年7月（v2.3.2）',
+    lastUpdated: '最終更新日: 2026年12月',
   },
 };
 
@@ -321,7 +321,7 @@ export const privacySections: Record<Lang, PrivacySection[]> = {
         {
           type: 'paragraph',
           runs: [
-            'The only external services involved are listed below. In every case, your browser communicates directly with the service — nothing passes through any server we operate:',
+            'The external services used by the extension are listed below. In every case, your browser communicates directly with the service — nothing passes through any server we operate:',
           ],
         },
         {
@@ -336,7 +336,11 @@ export const privacySections: Record<Lang, PrivacySection[]> = {
         },
         {
           type: 'paragraph',
-          runs: ['These services are limited to destinations you registered, opened, clipped, or enabled through an optional feature. The extension does not send their content to a server operated by Mark It Down.'],
+          runs: ['The extension connects to destinations you registered, opened, clipped, or enabled through an optional feature. It does not send their content to a server operated by Mark It Down.'],
+        },
+        {
+          type: 'paragraph',
+          runs: ['When you open an exported HTML document, the application displaying it may request stylesheets and fonts from jsDelivr. Standard HTML uses CDN styles for math and highlighted code; self-contained HTML embeds the styles but still uses CDN fonts for math. These requests happen when the document is opened, outside the extension. Without a connection or cached resources, its formatting may be incomplete.'],
         },
       ],
     },
@@ -626,7 +630,7 @@ export const privacySections: Record<Lang, PrivacySection[]> = {
         { type: 'paragraph', runs: ['Mark It Downは、サードパーティの分析、広告、データ収集サービスと連携していません。'] },
         {
           type: 'paragraph',
-          runs: ['関連する外部サービスは以下に限られ、いずれもお客様のブラウザから当該サービスへ直接通信し、当社サーバーを経由しません:'],
+          runs: ['拡張機能が利用する外部サービスは以下のとおりです。いずれもお客様のブラウザから当該サービスへ直接通信し、当社サーバーを経由しません:'],
         },
         {
           type: 'list',
@@ -640,7 +644,11 @@ export const privacySections: Record<Lang, PrivacySection[]> = {
         },
         {
           type: 'paragraph',
-          runs: ['対象は、ユーザーが登録、表示、クリップ、または任意機能として有効にした宛先に限られます。取得した内容がMark It Downの運営するサーバーへ送られることはありません。'],
+          runs: ['拡張機能は、ユーザーが登録、表示、クリップ、または任意機能として有効にした宛先に接続します。取得した内容がMark It Downの運営するサーバーへ送られることはありません。'],
+        },
+        {
+          type: 'paragraph',
+          runs: ['エクスポートしたHTML文書を開くと、表示するアプリがjsDelivrからスタイルシートやフォントを取得する場合があります。通常のHTMLは数式とコードの色付けにCDNのスタイルを使います。self-contained HTMLはスタイルを内包しますが、数式のフォントはCDNから取得します。この通信は拡張機能の外で文書を開いたときに発生します。通信できずキャッシュもない場合、表示が不完全になることがあります。'],
         },
       ],
     },

@@ -9,7 +9,7 @@
     "sync:dry": "npm run build && node scripts/sync-docs.mjs",
     "lint": "next lint",
     "audit:site": "node scripts/audit-site.mjs",
-    "test": "node scripts/test-margin-field.mjs"
+    "test": "node scripts/test-margin-field.mjs && node scripts/test-export-cdn.mjs"
   },
   "dependencies": {
     "budoux": "^0.8.4",
