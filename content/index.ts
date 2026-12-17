@@ -198,24 +198,12 @@ export const indexSections: Record<Lang, IndexSectionsCopy> = {
     ],
     recentEyebrow: "What's New",
     recentHeading: 'Recently Added',
-    recentStatus: 'v2.4.0 — Four partial languages, and fixes for timing problems.',
+    recentStatus: 'v2.4.1 — Cleaner exports, steadier Git sync, and links by alias.',
     recentItems: [
-      {
-        title: 'Four partial languages',
-        body: 'The interface can now show Spanish, French, Simplified Chinese, and Traditional Chinese. Only a small part is translated so far and everything else stays in English. No native speaker has reviewed the wording yet, and feedback is welcome.',
-      },
-      {
-        title: 'Fonts for Chinese text',
-        body: 'Chinese text now uses fonts suited to Traditional or Simplified Chinese. What you see depends on which Chinese fonts your computer has.',
-      },
-      {
-        title: 'Fixes for timing problems',
-        body: 'We fixed things that ran at the wrong moment and got in the way: the Alt menu, the Esc key in the Note log, tooltips, Focus Mode, and the selection toolbar. Most were verified in automated tests with the timing forced. The settings-saving work left open in v2.3.9 is finished.',
-      },
-      {
-        title: 'Alert borders in their own colour',
-        body: 'Alert blocks in the editor draw their left border in the colour of their type.',
-      },
+      { title: 'Cleaner exports and copy', body: 'Front matter is left out of exported and copied text. PDF and PNG now render in an isolated page. Some older front matter can still appear in DOCX and LaTeX exports.' },
+      { title: 'Links by alias', body: 'A [[link]] can find a note by an alias in its front matter. A title match takes precedence; aliases shared by multiple notes remain unresolved.' },
+      { title: 'Fonts for each note', body: 'Notes with a Japanese or Chinese language setting use the matching font list in the editor and preview.' },
+      { title: 'Git sync fixes', body: 'Sync waits when remote RSS settings cannot yet be applied, and clears deleted system notes from the queue after the remote confirms they are gone. Libraries were also updated, including ones with published security advisories.' },
     ],
     faqEyebrow: 'FAQ',
     faqHeading: 'Frequently Asked Questions',
@@ -317,24 +305,12 @@ export const indexSections: Record<Lang, IndexSectionsCopy> = {
     ],
     recentEyebrow: "What's New",
     recentHeading: '最近の追加機能',
-    recentStatus: 'v2.4.0 — 部分対応の4言語を追加、タイミングまわりの不具合を修正。',
+    recentStatus: 'v2.4.1 — front matterを除いた出力、Git同期の修正、エイリアスでのリンク。',
     recentItems: [
-      {
-        title: '部分対応の4言語を追加',
-        body: '表示言語にスペイン語・フランス語・簡体字中国語・繁体字中国語を追加した。翻訳済みなのは画面のごく一部で、残りは英語のまま表示される。訳文のネイティブスピーカーによる確認はまだで、フィードバックを歓迎する。',
-      },
-      {
-        title: '中国語向けのフォント',
-        body: '中国語の文字は、繁体字・簡体字それぞれに合うフォントで表示する。実際の見え方は、お使いのコンピューターにある中国語フォントによって変わる。',
-      },
-      {
-        title: 'タイミングまわりの不具合を修正',
-        body: '処理のタイミングがずれて操作の邪魔になる問題を修正した。対象はAltメニュー、Note logのEsc、ツールチップ、Focus Mode、選択ツールバー。多くはタイミングを強制した自動テストでの確認。v2.3.9で残した設定保存の順番待ちも完了した。',
-      },
-      {
-        title: 'Alertの罫線を種類ごとの色に',
-        body: 'エディタ内のAlertの左罫線が、種類ごとの色で描画される。',
-      },
+      { title: '書き出しとコピー', body: 'ノートのfront matterを本文として出力しないようにした。PDFとPNGは隔離したページで描画する。古い形式のfront matterはDOCXとLaTeXに残る場合がある。' },
+      { title: 'エイリアスでリンク', body: 'front matterに設定したエイリアスでも[[リンク]]からノートを探せる。タイトルの一致を優先し、同じエイリアスを複数のノートが持つ場合は解決しない。' },
+      { title: 'ノートの言語に合ったフォント', body: '日本語・中国語の言語設定があるノートは、エディタとプレビューでそれぞれに合うフォントを使う。' },
+      { title: 'Git同期の修正', body: 'リモートのRSS設定を反映できない間はpushを待ち、削除したシステムノートはリモートで確認できた時点で待ち行列から外す。公開済みのセキュリティ勧告があるものを含むライブラリも更新した。' },
     ],
     faqEyebrow: 'FAQ',
     faqHeading: 'よくある質問',
@@ -380,13 +356,13 @@ export const indexJsonLd: Record<Lang, Record<string, unknown>> = {
     isAccessibleForFree: true,
     keywords:
       'Markdown editor, Chrome extension, Web Clipper, AI output, ChatGPT, Claude, Git sync, side panel, Obsidian compatible, Zenn, Hugo, EPUB export, LaTeX, Mermaid, offline, no telemetry',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-17',
     offers: {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'USD',
     },
-    softwareVersion: '2.4.0',
+    softwareVersion: '2.4.1',
     author: {
       '@type': 'Person',
       name: 'Mark It Down Developer',
@@ -452,13 +428,13 @@ export const indexJsonLd: Record<Lang, Record<string, unknown>> = {
     isAccessibleForFree: true,
     keywords:
       'Markdownエディタ, Chrome拡張, Webクリッパー, AI出力, ChatGPT, Claude, Git同期, サイドパネル, Obsidian互換, Zenn, Hugo, EPUBエクスポート, LaTeX, Mermaid, オフライン, テレメトリなし',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-17',
     offers: {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'JPY',
     },
-    softwareVersion: '2.4.0',
+    softwareVersion: '2.4.1',
     author: {
       '@type': 'Person',
       name: 'Mark It Down Developer',

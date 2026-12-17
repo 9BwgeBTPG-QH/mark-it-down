@@ -504,7 +504,7 @@ export const featuresSections: Record<Lang, FeaturesSectionsCopy> = {
             { code: '[[Title|Alias]]' },
             '. Type ',
             { code: '[[' },
-            ' for a fuzzy-search autocomplete popover. Resolved links are green, unresolved red, ambiguous amber. Ctrl+Click to navigate',
+            ' for a fuzzy-search autocomplete popover. Note aliases in front matter resolve on exact match; title matches take precedence and shared aliases remain unresolved. Resolved links are green, unresolved red, ambiguous amber. Ctrl+Click to navigate',
           ],
         },
         {
@@ -812,7 +812,7 @@ export const featuresSections: Record<Lang, FeaturesSectionsCopy> = {
         },
         {
           title: 'Interface Languages',
-          body: 'English and Japanese, plus partial Spanish / French / Simplified Chinese / Traditional Chinese. The partial languages are unreviewed by native speakers and show English where untranslated. Chinese text uses separate Traditional and Simplified font lists; the result depends on the fonts installed on your computer',
+          body: 'English and Japanese, plus partial Spanish / French / Simplified Chinese / Traditional Chinese. The partial languages are unreviewed by native speakers and show English where untranslated. Notes with Japanese or Chinese language settings use matching font lists in the editor and preview; the result depends on the fonts installed on your computer',
         },
         {
           title: 'Background Texture',
@@ -1362,7 +1362,7 @@ export const featuresSections: Record<Lang, FeaturesSectionsCopy> = {
             { code: '[[タイトル|表示名]]' },
             ' で書ける。',
             { code: '[[' },
-            ' と入力するとファジー検索のポップオーバーが開く。resolved は緑、unresolved は赤、ambiguous は黄色で表示。Ctrl+Click でリンク先ノートに移動',
+            ' と入力するとファジー検索のポップオーバーが開く。front matterのエイリアスも完全一致で解決。タイトルの一致を優先し、重複するエイリアスは未解決。resolved は緑、unresolved は赤、ambiguous は黄色で表示。Ctrl+Click でリンク先ノートに移動',
           ],
         },
         {
@@ -1607,7 +1607,7 @@ export const featuresSections: Record<Lang, FeaturesSectionsCopy> = {
         },
         {
           title: '表示言語',
-          body: '英語・日本語に加え、スペイン語・フランス語・簡体字中国語・繁体字中国語を部分対応。部分対応の4言語はネイティブスピーカーによる確認がなく、未翻訳の部分は英語で表示。中国語は繁体字用・簡体字用のフォント指定を分けて持ち、見え方は端末にあるフォントによって変わる',
+          body: '英語・日本語に加え、スペイン語・フランス語・簡体字中国語・繁体字中国語を部分対応。部分対応の4言語はネイティブスピーカーによる確認がなく、未翻訳の部分は英語で表示。日本語・中国語の言語設定があるノートはエディタとプレビューで対応するフォントを使い、見え方は端末にあるフォントによって変わる',
         },
         { title: '背景テクスチャ', body: '自分で選んだ画像で「自分の場所」にする' },
         { title: 'Auto Pair', body: '括弧、引用符を自動補完' },

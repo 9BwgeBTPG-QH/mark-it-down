@@ -96,12 +96,27 @@ export interface ChangelogVersion {
 export const changelogVersions: Record<Lang, ChangelogVersion[]> = {
   en: [
     {
+      version: 'v2.4.1', highlight: 'Cleaner exports, steadier Git sync, and links by alias.', status: 'Under Review', statusClass: 'under-review', latest: true, defaultOpen: true,
+      theme: 'A patch release covering exports, Git sync, aliases and note language. Most changes were checked in automated tests.',
+      sections: [
+        { title: 'Added', items: [
+          { term: ['Links by alias'], description: ['Wikilinks resolve note aliases in links, exact-match suggestions, backlinks, the note graph and OKF export. Titles take precedence; shared aliases remain unresolved.'] },
+          { term: ['Note language and fonts'], description: ['Japanese and Chinese language settings select matching font lists in the editor and preview. The resulting glyphs have not been visually checked.'] },
+        ] },
+        { title: 'Fixed', items: [
+          { term: ['Export and copy'], description: ['Front matter is excluded from HTML, PDF, PNG, DOCX and LaTeX output and rich-text copy. Older front matter in the body may still appear in DOCX and LaTeX. A body block resembling front matter can also be removed from HTML and rich-text copy.'] },
+          { term: ['PDF and PNG'], description: ['Exports render in isolated pages. One PDF was checked in Windows Chrome; normal menu export was not checked in that test.'] },
+          { term: ['Git sync'], description: ['Push waits when remote RSS settings cannot be applied; confirmed remote deletions are removed from the system-note queue. These cases were checked in automated tests, not against a real remote.'] },
+          { term: ['Other fixes'], description: ['Home key behavior in inputs, ChatGPT clipping, and saving export destinations.'] },
+        ] },
+        { title: 'Changed', items: [ { term: ['Dependencies'], description: ['Updated KaTeX, Mermaid, DOMPurify and Milkdown, including libraries with published security advisories.'] } ] },
+      ],
+    },
+    {
       version: 'v2.4.0',
       highlight: 'Four partial languages, and fixes for timing problems.',
-      status: 'Under Review',
-      statusClass: 'under-review',
-      latest: true,
-      defaultOpen: true,
+      status: 'Released',
+      statusClass: 'released',
       theme: 'This release adds four interface languages: Spanish, French, Simplified Chinese, and Traditional Chinese. All four are partial, no native speaker has reviewed them yet, and anything untranslated stays in English. The rest is fixes for timing problems, where something that ran at the wrong moment could get in the way of what you had just done, plus the settings-saving work that v2.3.9 left open. Most fixes were verified in automated tests with the timing forced, so we do not know how often you would have hit them in normal use.',
       sections: [
         {
@@ -1732,12 +1747,27 @@ export const changelogVersions: Record<Lang, ChangelogVersion[]> = {
   ],
   ja: [
     {
+      version: 'v2.4.1', highlight: '出力とGit同期を修正、エイリアスでのリンクに対応。', status: '審査中', statusClass: 'under-review', latest: true, defaultOpen: true,
+      theme: 'エクスポート、Git同期、エイリアス、ノートの言語に関する修正を含むパッチリリース。多くは自動テストで確認した。',
+      sections: [
+        { title: 'Added', items: [
+          { term: ['エイリアスでリンク'], description: ['wikilink、完全一致の候補、バックリンク、ノートグラフ、OKF出力でノートのエイリアスを解決する。タイトルの一致を優先し、重複するエイリアスは解決しない。'] },
+          { term: ['ノートの言語とフォント'], description: ['日本語・中国語の言語設定に合わせてエディタとプレビューのフォントを選ぶ。字形の目視確認はしていない。'] },
+        ] },
+        { title: 'Fixed', items: [
+          { term: ['書き出しとコピー'], description: ['HTML、PDF、PNG、DOCX、LaTeXとリッチテキストコピーでfront matterを本文から除く。古い形式のfront matterはDOCXとLaTeXに残る場合がある。本文中でfront matterに似たブロックがHTMLとリッチテキストコピーから除かれる場合もある。'] },
+          { term: ['PDFとPNG'], description: ['隔離したページで描画する。PDFはWindows Chromeで1件確認したが、その確認では通常のメニューを経由していない。'] },
+          { term: ['Git同期'], description: ['リモートのRSS設定を反映できない間はpushを待ち、リモートで確認したシステムノートの削除を待ち行列から外す。実際のリモートではなく自動テストで確認した。'] },
+          { term: ['その他'], description: ['入力欄でのHomeキー、ChatGPTの会話クリップ、エクスポート先の保存を修正。'] },
+        ] },
+        { title: 'Changed', items: [ { term: ['ライブラリ更新'], description: ['KaTeX、Mermaid、DOMPurify、Milkdownを更新。公開済みのセキュリティ勧告があるものを含む。'] } ] },
+      ],
+    },
+    {
       version: 'v2.4.0',
       highlight: '部分対応の4言語を追加、タイミングまわりの不具合を修正。',
-      status: '審査中',
-      statusClass: 'under-review',
-      latest: true,
-      defaultOpen: true,
+      status: 'リリース済',
+      statusClass: 'released',
       theme: '表示言語にスペイン語・フランス語・簡体字中国語・繁体字中国語を追加するリリース。4言語とも部分対応で、ネイティブスピーカーによる確認はまだなく、未翻訳の部分は英語のまま表示される。ほかは、処理のタイミングがずれて操作の邪魔になる問題の修正と、v2.3.9で残した設定保存の順番待ちの完了。修正の多くは、タイミングを強制した自動テストで確認したもので、通常の利用でどれくらいの頻度で起きていたかは分かっていない。',
       sections: [
         {
